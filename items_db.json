@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LF-1001",
+    "status": "lost",
+    "item_name": "Sony WH-1000XM5 Wireless Headphones",
+    "category": "Electronics",
+    "location": "Central Library — 3rd Floor Quiet Zone",
+    "date": "2026-12-05",
+    "description": "Matte black over-ear noise-canceling headphones inside a charcoal fabric hard shell case. Small silver scratch near the left hinge and a braided USB-C cable tucked in the inner mesh pocket.",
+    "contact_hint": "Message Alex R. via campus directory or check Library West Desk (Ref #A-19)"
+  },
+  {
+    "id": "LF-1002",
+    "status": "found",
+    "item_name": "Black Over-Ear Headphones in Hard Case",
+    "category": "Electronics",
+    "location": "Central Library — Study Carrel 3B",
+    "date": "2026-12-05",
+    "description": "Found matte black wireless over-ear headphones zipped in a dark grey fabric case left under desk 3B. Includes a short braided charging cable inside the case pocket.",
+    "contact_hint": "Held at Central Library Ground Floor Lost & Found Desk (Ask for Desk Ticket #L-402)"
+  },
+  {
+    "id": "LF-1003",
+    "status": "lost",
+    "item_name": "Olive Green Hydro Flask (32 oz)",
+    "category": "Accessories",
+    "location": "North Campus Recreation Center",
+    "date": "2026-12-06",
+    "description": "Wide-mouth olive green insulated stainless steel bottle with a black straw lid. Covered in three vinyl stickers: Yosemite Valley, a geometric mountain badge, and a small yellow smiley face near the base.",
+    "contact_hint": "Call/text Rec Center Front Desk ext. 4410 with sticker verification"
+  },
+  {
+    "id": "LF-1004",
+    "status": "found",
+    "item_name": "Stickered Insulated Water Bottle",
+    "category": "Accessories",
+    "location": "Recreation Center — Court 2 Bleachers",
+    "date": "2026-12-06",
+    "description": "Army/olive green 32 oz metal water bottle with black flip-straw cap and national park mountain decals on the side. Slight dent on the bottom rim.",
+    "contact_hint": "Rec Center Equipment Cage — ask staff for Lost Bottle Bin #7"
+  },
+  {
+    "id": "LF-1005",
+    "status": "lost",
+    "item_name": "Cognac Leather Slim Cardholder Wallet",
+    "category": "Bags & Wallets",
+    "location": "Union Station Metro — Northbound Platform",
+    "date": "2026-12-04",
+    "description": "Thin brown genuine leather card wallet with 4 card slots and a middle cash pocket. Has initials 'M.K.' subtly blind-debossed on the back bottom corner. Contained a metro pass and a coffee punch card.",
+    "contact_hint": "Reach out to Maya K. at maya.k.lostitem@example.edu"
+  },
+  {
+    "id": "LF-1006",
+    "status": "found",
+    "item_name": "Brown Leather Card Wallet",
+    "category": "Bags & Wallets",
+    "location": "Union Station Metro — Turnstile B",
+    "date": "2026-12-04",
+    "description": "Slim tan-brown leather cardholder picked up near the fare gates. Contains a transit smartcard and a stamped cafe loyalty card. Faint embossed letters visible on one side.",
+    "contact_hint": "Union Station Security Kiosk — Reference Log #MS-88 (ID check required)"
+  },
+  {
+    "id": "LF-1007",
+    "status": "lost",
+    "item_name": "Toyota Key Fob on Red Climbing Carabiner",
+    "category": "Keys & IDs",
+    "location": "Engineering Quad Courtyard",
+    "date": "2026-12-07",
+    "description": "Black 3-button Toyota smart key fob attached to a worn red anodized aluminum carabiner along with two brass house keys and a tiny silver flashlight.",
+    "contact_hint": "Engineering Dean's Reception Desk — ask for Sam (ext. 2190)"
+  },
+  {
+    "id": "LF-1008",
+    "status": "found",
+    "item_name": "Car Key Set with Red Carabiner",
+    "category": "Keys & IDs",
+    "location": "Science & Engineering Café Patio",
+    "date": "2026-12-07",
+    "description": "Keyring clipped to a scuffed red carabiner found on an outdoor bistro table. Has a black automaker fob, two standard metal keys, and a miniature LED keychain light.",
+    "contact_hint": "Café Counter Manager — stored in the office safe (Ref #ENG-14)"
+  },
+  {
+    "id": "LF-1009",
+    "status": "lost",
+    "item_name": "Navy Patagonia Fleece Pullover (Size M)",
+    "category": "Clothing",
+    "location": "Main Auditorium — Row H",
+    "date": "2026-12-03",
+    "description": "Dark navy blue half-snap Synchilla fleece jacket with burgundy trim around the collar and chest pocket flap. Left draped over seat H-14 after evening lecture.",
+    "contact_hint": "Campus Events Office Room 102 or email events-help@example.edu"
+  },
+  {
+    "id": "LF-1010",
+    "status": "found",
+    "item_name": "Blue Fleece Half-Snap Pullover",
+    "category": "Clothing",
+    "location": "Main Auditorium — Coat Check Alcove",
+    "date": "2026-12-03",
+    "description": "Medium navy blue fleece pullover with maroon/burgundy pocket accents turned in by evening custodial staff.",
+    "contact_hint": "Auditorium Coat Check Desk (Open 9 AM - 5 PM, Ticket #AUD-51)"
+  },
+  {
+    "id": "LF-1011",
+    "status": "lost",
+    "item_name": "Apple 70W USB-C Power Adapter & MagSafe Cable",
+    "category": "Electronics",
+    "location": "Student Union — 2nd Floor Lounge",
+    "date": "2026-12-08",
+    "description": "White Apple laptop charger brick with a faint blue sharpie dot next to the USB-C port and a slightly frayed woven white MagSafe 3 cable.",
+    "contact_hint": "Student Union Info Desk — leave message for Jordan T."
+  },
+  {
+    "id": "LF-1012",
+    "status": "found",
+    "item_name": "Prescription Tortoiseshell Eyeglasses",
+    "category": "Accessories",
+    "location": "Botanical Garden Greenhouse Bench",
+    "date": "2026-12-06",
+    "description": "Round tortoiseshell acetate frame glasses inside a soft sky-blue microfiber pouch. No case brand visible.",
+    "contact_hint": "Botanical Garden Visitor Center Front Desk (Ref #BG-09)"
+  },
+  {
+    "id": "LF-1013",
+    "status": "lost",
+    "item_name": "Hardcover Linear Algebra Textbook + Blue Notebook",
+    "category": "Documents & Books",
+    "location": "Shuttle Bus Route 4 (Northbound)",
+    "date": "2026-12-07",
+    "description": "5th edition hardcover textbook with yellow sticky tabs sticking out of Chapter 4, bundled with a spiral-bound cobalt blue Moleskine notebook containing handwritten lecture notes.",
+    "contact_hint": "Transit Lost & Found Office (Ref #BUS-303)"
+  },
+  {
+    "id": "LF-1014",
+    "status": "found",
+    "item_name": "White Laptop USB-C Charger Brick",
+    "category": "Electronics",
+    "location": "Student Union — Mezzanine Booth 4",
+    "date": "2026-12-08",
+    "description": "White compact power brick with a woven MagSafe-style white cord plugged into the wall outlet under Booth 4. Small blue ink mark near the port.",
+    "contact_hint": "Student Union Welcome Counter — Ask for Locker #SU-22"
+  },
+  {
+    "id": "LF-1015",
+    "status": "lost",
+    "item_name": "Silver Macbook",
+    "category": "Electronics",
+    "location": "Central Library",
+    "date": "2026-12-09",
+    "description": "A silver color macbook with a scratch near the apple logo and the right side bottom",
+    "contact_hint": "Campus security desk"
+  }
+]
